@@ -53,7 +53,7 @@ export const translations = {
         ["Biến chứng thai sản", "Tỷ lệ 60 ngày", "Áp dụng chờ tỷ lệ cho phần hạn mức tăng thêm (+55 triệu so với 2025)"],
         ["Sinh đẻ (Sinh thường & Sinh mổ)", "Tỷ lệ 270 ngày", "50tr cũ hưởng 100%; phần tăng thêm (+55tr) tính theo số ngày/270"],
         ["Tử vong do bệnh thông thường", "30 ngày", "Kể từ ngày bắt đầu tham gia bảo hiểm"],
-        ["Tử vong / TTVV do bệnh có sẵn, đặc biệt, mãn tính, thai sản", "365 ngày", "Miễn nếu đã tham gia đủ 01 năm liên tục từ hợp đồng trước"],
+        ["Tử\u00A0vong / TTVV do bệnh có\u00A0sẵn, đặc\u00A0biệt, mãn\u00A0tính,\nthai\u00A0sản", "365 ngày", "Miễn nếu đã tham gia đủ 01 năm liên tục từ hợp đồng trước"],
       ],
     },
     benefits: {
