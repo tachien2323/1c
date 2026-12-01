@@ -184,31 +184,51 @@ export function HeroAndGeneral({ onOpenChat }: HeroAndGeneralProps) {
             </ul>
           </div>
 
-          {/* Waiting Periods Table */}
+          {/* Waiting Periods: Mobile Cards + Desktop Table */}
           <div className="mt-8">
             <div className="flex items-center gap-2 text-base font-extrabold text-[#180F50] mb-3">
-              <Clock className="w-4 h-4 text-[#1FA3AD]" />
+              <Clock className="w-4 h-4 text-[#1FA3AD] shrink-0" />
               <span>{t.general.waitingTitle}</span>
             </div>
-            <div className="overflow-x-auto rounded-xl border border-[#E6E8F0]">
-              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+
+            {/* Mobile Card View (< md) */}
+            <div className="md:hidden space-y-3">
+              {t.general.waitingRows.map((row, idx) => (
+                <div
+                  key={idx}
+                  className="bg-[#F7F8FC] rounded-xl border border-[#E6E8F0] p-4 space-y-2"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <span className="text-sm font-bold text-[#180F50] leading-snug flex-1 min-w-[160px]">
+                      {row[0]}
+                    </span>
+                    <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-[#EAF9FA] border border-[#34C8D2]/40 text-xs font-extrabold text-[#1FA3AD] shrink-0">
+                      {row[1]}
+                    </span>
+                  </div>
+                  <p className="text-xs text-[#4A4766] leading-relaxed">{row[2]}</p>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop Table View (>= md) */}
+            <div className="hidden md:block overflow-x-auto rounded-xl border border-[#E6E8F0]">
+              <table className="w-full text-left border-collapse text-sm">
                 <thead>
                   <tr className="bg-[#180F50] text-white">
-                    {t.general.waitingHeaders.map((h) => (
-                      <th key={h} className="py-3 px-4 font-bold">
-                        {h}
-                      </th>
-                    ))}
+                    <th className="py-3 px-4 font-bold w-[34%]">{t.general.waitingHeaders[0]}</th>
+                    <th className="py-3 px-4 font-bold w-[24%]">{t.general.waitingHeaders[1]}</th>
+                    <th className="py-3 px-4 font-bold w-[42%]">{t.general.waitingHeaders[2]}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#E6E8F0] bg-white">
                   {t.general.waitingRows.map((row, idx) => (
                     <tr key={idx} className="hover:bg-[#F7F8FC] transition-colors">
-                      <td className="py-3 px-4 font-semibold text-[#180F50]">{row[0]}</td>
-                      <td className="py-3 px-4 font-bold text-[#1FA3AD] whitespace-nowrap">
+                      <td className="py-3 px-4 font-semibold text-[#180F50] align-top">{row[0]}</td>
+                      <td className="py-3 px-4 font-bold text-[#1FA3AD] align-top">
                         {row[1]}
                       </td>
-                      <td className="py-3 px-4 text-[#4A4766]">{row[2]}</td>
+                      <td className="py-3 px-4 text-[#4A4766] align-top">{row[2]}</td>
                     </tr>
                   ))}
                 </tbody>
