@@ -199,7 +199,7 @@ export function HeroAndGeneral({ onOpenChat }: HeroAndGeneralProps) {
                   className="bg-[#F7F8FC] rounded-xl border border-[#E6E8F0] p-4 space-y-2"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-2">
-                    <span className="text-sm font-bold text-[#180F50] leading-snug flex-1 min-w-[160px]">
+                    <span className="text-sm font-bold text-[#180F50] leading-snug flex-1 min-w-[160px] whitespace-pre-line">
                       {row[0]}
                     </span>
                     <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-[#EAF9FA] border border-[#34C8D2]/40 text-xs font-extrabold text-[#1FA3AD] shrink-0">
@@ -216,15 +216,15 @@ export function HeroAndGeneral({ onOpenChat }: HeroAndGeneralProps) {
               <table className="w-full text-left border-collapse text-sm">
                 <thead>
                   <tr className="bg-[#180F50] text-white">
-                    <th className="py-3 px-4 font-bold w-[34%]">{t.general.waitingHeaders[0]}</th>
-                    <th className="py-3 px-4 font-bold w-[24%]">{t.general.waitingHeaders[1]}</th>
-                    <th className="py-3 px-4 font-bold w-[42%]">{t.general.waitingHeaders[2]}</th>
+                    <th className="py-3 px-4 font-bold w-[36%]">{t.general.waitingHeaders[0]}</th>
+                    <th className="py-3 px-4 font-bold w-[20%]">{t.general.waitingHeaders[1]}</th>
+                    <th className="py-3 px-4 font-bold w-[44%]">{t.general.waitingHeaders[2]}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#E6E8F0] bg-white">
                   {t.general.waitingRows.map((row, idx) => (
                     <tr key={idx} className="hover:bg-[#F7F8FC] transition-colors">
-                      <td className="py-3 px-4 font-semibold text-[#180F50] align-top">{row[0]}</td>
+                      <td className="py-3 px-4 font-semibold text-[#180F50] align-top whitespace-pre-line">{row[0]}</td>
                       <td className="py-3 px-4 font-bold text-[#1FA3AD] align-top">
                         {row[1]}
                       </td>

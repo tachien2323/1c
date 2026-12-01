@@ -48,7 +48,7 @@ export const translations = {
       waitingHeaders: ["Quyền lợi / Trường hợp", "Thời gian chờ", "Ghi chú chi tiết"],
       waitingRows: [
         ["Tai nạn", "0 ngày (Không áp dụng)", "Hiệu lực ngay từ ngày bắt đầu tham gia bảo hiểm"],
-        ["Ốm bệnh thông thường / Nha khoa / Khám thai định kỳ", "0 ngày (Không áp dụng)", "Được bảo hiểm ngay từ ngày hiệu lực hợp đồng"],
+        ["Ốm\u00A0bệnh thông\u00A0thường / Nha\u00A0khoa\nKhám\u00A0thai định\u00A0kỳ", "0 ngày (Không áp dụng)", "Được bảo hiểm ngay từ ngày hiệu lực hợp đồng"],
         ["Điều trị Bệnh đặc biệt, Bệnh có sẵn", "0 ngày (Không áp dụng)", "Miễn thời gian chờ điều trị cho CBNV 1C Việt Nam"],
         ["Biến chứng thai sản", "Tỷ lệ 60 ngày", "Áp dụng chờ tỷ lệ cho phần hạn mức tăng thêm (+55 triệu so với 2025)"],
         ["Sinh đẻ (Sinh thường & Sinh mổ)", "Tỷ lệ 270 ngày", "50tr cũ hưởng 100%; phần tăng thêm (+55tr) tính theo số ngày/270"],
